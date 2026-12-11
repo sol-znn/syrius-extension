@@ -110,15 +110,17 @@
   "overrides": {
     "inflight": "npm:@npmcli/promise-spawn@^7.0.0",
     "rimraf": "^5.0.0",
-    "glob": "^14.0.2",
-    "minimatch": "^11.0.1",
+    "glob": "^14.0.7",
+    "minimatch": "^11.0.12",
     "argon2": "^0.45.1",
     "qs": "^6.16.0",
-    "@ethersproject/providers": {
-      "ws": "^8.21.3"
-    },
     "xcode": {
       "uuid": "^11.1.1"
-    }
+    },
+    "tar": "^8.0.5",
+    "cross-spawn": "^7.1.0",
+    "terser": "^5.51.4",
+    "ws": "^8.23.2",
+    "css-what": "^8.1.0"
   }
 }
